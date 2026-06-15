@@ -1,0 +1,29 @@
+.hello{
+    text-align: center;
+    background-color: aquamarine;
+    color: blue;
+    padding: 100px;
+    margin: 100px;
+    font-style: italic;
+}
+.this{
+    text-align: center;
+    background-color: blueviolet;
+    color: bisque;
+    padding: 50px;
+    margin: 30px;
+}
+.how{
+    text-align: center;
+    background-color: aqua;
+    color: brown;
+    padding: 100px;
+    margin: 50px;
+}
+.hope{
+    text-align: left;
+    background-color: chocolate;
+    color: black;
+    padding: 50px ;
+    margin: 50px;
+}
